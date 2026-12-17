@@ -1,0 +1,28 @@
+nostr-relay
+nostr-relay.exe
+nostr-relay.sqlite
+litestream.yaml
+.nostr-relay.sqlite-litestream
+#
+#
+nostr-relay.sqlite-shm
+nostr-relay.sqlite-wal
+scripts/
+*.sh
+*.cmd
+*.json
+*.diff
+*.*-wal
+*.tmp
+*.tmp-shm
+*.patch
+*.log
+bk/
+tool/
+
+# relayrpc golden fixtures are the shared wire contract with the gateway — must be committed
+!testdata/relayrpc-fixtures/*.json
+
+# build output
+/Mosavi-Relay-Service
+/nostr-relay
